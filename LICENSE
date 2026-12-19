@@ -1,0 +1,47 @@
+Copyright (c) 2026 James Gillen (MiniRCandMore). All Rights Reserved.
+
+This repository contains compiled firmware update files for MiniRCandMore
+desktop robots ("the Firmware"). The Firmware is proprietary software owned by
+James Gillen. It is licensed, not sold.
+
+PERMITTED USE
+The owner of a genuine MiniRCandMore robot may allow that robot to download
+and install the Firmware from this repository, for use on that robot only.
+
+PROHIBITED USE
+Without prior written permission from the copyright holder, you may not:
+  1. copy, redistribute, publish, sell, rent, lease or sublicense the Firmware;
+  2. modify, adapt, translate or create derivative works of the Firmware;
+  3. decompile, disassemble, reverse engineer or attempt to extract source
+     code, algorithms, artwork or data from the Firmware, except to the extent
+     applicable law expressly permits despite this restriction;
+  4. install the Firmware on any device that is not a genuine MiniRCandMore
+     robot, or use it to build, sell or support a competing or imitation product;
+  5. remove or alter any copyright, ownership or licensing notice;
+  6. circumvent, disable or forge the update signature check.
+
+No other rights are granted. Nothing in this repository grants a license under
+any patent, trademark, design right or other intellectual property right.
+Viewing this repository or downloading a file from it does not transfer any
+ownership of the Firmware to you.
+
+NO WARRANTY
+THE FIRMWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE
+COPYRIGHT HOLDER IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+FROM THE USE OF, OR INABILITY TO USE, THE FIRMWARE. Nothing here limits any
+right you have under consumer protection law that cannot be waived.
+
+TERMINATION
+Any breach of these terms ends your license automatically. The copyright holder
+may pursue all remedies available under applicable law, including claims for
+copyright infringement and DMCA takedown notices.
+
+THIRD-PARTY COMPONENTS
+The Firmware includes open-source libraries (for example the Arduino-ESP32
+core, U8g2, and Mbed TLS), which remain under their own licenses. This license
+applies only to the original firmware code written by the copyright holder.
+See NOTICE.md.
+
+Contact: see the "Contact" section of README.md.
